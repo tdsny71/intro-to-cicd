@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Updated test placeholder with actual test for index.js function sayHi
       - name: Install dependencies
         run: npm install
       - name: Run tests
